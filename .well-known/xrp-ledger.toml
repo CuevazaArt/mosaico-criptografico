@@ -13,8 +13,6 @@ website = "https://mosaico-criptografico.vercel.app"
 github = "https://github.com/CuevazaArt/mosaico-criptografico"
 docs = "https://mosaico-criptografico.vercel.app/verify"
 trust_issue = "https://github.com/CuevazaArt/mosaico-criptografico/blob/main/XAMAN_TRUST_ISSUE.md"
-twitter = "@TuHandlependient"
-email = "arq.valenteochoa@gmail.com"
 
 # Mosaic Keychain NFT protocol (self-mint utility — Issuer must equal Owner)
 [NFT_PROTOCOL.MOSAIC_KEYCHAIN]
