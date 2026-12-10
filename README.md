@@ -1,14 +1,26 @@
 # Cryptographic Mosaic — Sensory 2FA for XRPL
 
-> **Every XRPL address gets a unique visual fingerprint.** If the address changes by one character, the mosaic changes completely — so you catch phishing and clipboard attacks before you sign.
+> **Every XRPL address gets a unique visual fingerprint.** If the address changes by one character, the mosaic changes completely — so you can catch phishing and clipboard attacks before you sign.
+
+![JavaScript](https://img.shields.io/badge/JavaScript-ES%20modules-F7DF1E?logo=javascript&logoColor=black)
+![XRPL](https://img.shields.io/badge/XRPL-XLS--20%20NFT-23292F?logo=xrp&logoColor=white)
+![Web Audio](https://img.shields.io/badge/Web%20Audio-API-orange)
+![Vercel](https://img.shields.io/badge/deploy-Vercel-black?logo=vercel)
+![Status](https://img.shields.io/badge/status-hackathon%20prototype-orange)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+🇪🇸 **Resumen:** huella visual y sonora determinista para direcciones del XRP Ledger: si cambia un solo carácter de la dirección, el mosaico cambia por completo, lo que ayuda a detectar phishing y ataques de portapapeles. Prototipo de hackathon (Make Waves on XRPL), experimental.
 
 | | |
 |---|---|
 | **Live Demo (Vercel)** | [mosaico-criptografico.vercel.app](https://mosaico-criptografico.vercel.app) |
 | **GitHub Pages** | [cuevazaart.github.io/mosaico-criptografico](https://cuevazaart.github.io/mosaico-criptografico/) |
+| **Demo video** | [assets/demo-make-waves.mp4](assets/demo-make-waves.mp4) |
 | **Repository** | [github.com/CuevazaArt/mosaico-criptografico](https://github.com/CuevazaArt/mosaico-criptografico) |
-| **NPM Package** | [`cryptographic_mosaic_keychain`](https://www.npmjs.com/package/cryptographic_mosaic_keychain) |
+| **npm package** | Package manifest prepared (`cryptographic_mosaic_keychain`); not published to the npm registry yet |
 | **Hackathon** | Make Waves on XRPL — Security & Usability track |
+
+**Status:** experimental hackathon prototype. Not audited; on-chain actions are your own responsibility (see [LEGAL.md](LEGAL.md)).
 
 ---
 
@@ -37,11 +49,11 @@ Make Waves rewards projects that drive **real usage on the XRP Ledger**. Cryptog
 | **Non-custodial wallets** | Gem Wallet, Crossmark, Xaman (Xumm) signing |
 | **On-chain queries** | `account_nfts` to verify self-issued identity |
 
-**Ecosystem growth path:** Every XRPL user who adopts the standard mints 1 identity NFT. If integrated into Xaman, Gem, or Crossmark natively, millions of `account_nfts` verification calls could run before every outbound payment — turning security into recurring on-chain activity.
+**Ecosystem growth path:** Every XRPL user who adopts the standard mints 1 identity NFT. If integrated into Xaman, Gem, or Crossmark natively, `account_nfts` verification calls could run before outbound payments. This is a goal, not a measured result.
 
 ---
 
-## Try it now (3-minute judge walkthrough)
+## Try it now (3-minute walkthrough)
 
 1. Open the **[live demo](https://mosaico-criptografico.vercel.app)** → tab **Comparator**.
 2. Notice Address A and B look similar in text but produce **radically different mosaics** (red badge = phishing detected).
