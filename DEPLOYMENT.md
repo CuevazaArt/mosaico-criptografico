@@ -1,5 +1,8 @@
 # Mainnet & Make Waves Deployment Guide
 
+> **Estado / Status (dic-2026):** Make Waves on XRPL cerró el **21-sep-2026**. El proyecto **no fue enviado**: el registro final y el formulario de entrega no se completaron antes de la fecha límite del **21-jul-2026**. Este documento se conserva solo como documentación histórica.
+> **Status (Dec 2026):** Make Waves on XRPL closed on **2026-09-21**. The project was **not submitted**: the final registration and the submission form were not completed before the **2026-07-21** deadline. This document is kept as historical documentation only.
+
 Production dApp: **https://mosaico-criptografico.vercel.app**
 
 This guide covers credential setup, encrypted vault sync, and Vercel deployment.
@@ -110,6 +113,8 @@ Chrome → `chrome://extensions` → Developer mode → Load unpacked → `/exte
 
 ## 8. Security checklist (run before submission)
 
+> Make Waves closed on 2026-09-21; the items below marked as not performed belong to the submission that was never completed.
+
 - [x] `.env` gitignored and blocked by `.vercelignore`
 - [x] `config.runtime.js` gitignored (regenerated at build)
 - [x] `npm run audit` passes
@@ -118,7 +123,7 @@ Chrome → `chrome://extensions` → Developer mode → Load unpacked → `/exte
 - [x] Live demo: https://mosaico-criptografico.vercel.app
 - [x] GitHub Pages enabled (Source: GitHub Actions) — https://cuevazaart.github.io/mosaico-criptografico/
 - [ ] Demo video with Mainnet tx hash recorded
-- [ ] Screenshots for Devpost submission
+- [ ] ~~Screenshots for Devpost submission~~ — not performed (Make Waves closed)
 
 ---
 

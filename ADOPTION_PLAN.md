@@ -1,6 +1,10 @@
 # Adoption Campaign Plan — Cryptographic Mosaic
 
 **Goal:** Turn a polished Mainnet demo into measurable XRPL traction for Make Waves (Jun–Sep 2026).  
+
+> **Estado / Status (dic-2026):** Make Waves on XRPL cerró el **21-sep-2026**. El proyecto **no fue enviado**: el registro final y el formulario de entrega no se completaron antes de la fecha límite del **21-jul-2026**. Este documento se conserva solo como documentación histórica.
+> **Status (Dec 2026):** Make Waves on XRPL closed on **2026-09-21**. The project was **not submitted**: the final registration and the submission form were not completed before the **2026-07-21** deadline. This document is kept as historical documentation only.
+
 **Product version:** 3.9.0 · **Live:** https://mosaico-criptografico.vercel.app
 
 ---
@@ -24,8 +28,8 @@ Track mints via Bithomp / explorer filters on taxon `1001` + self-issued pattern
 - [x] Semi-anchored layout (v3.9.0)
 - [x] Demo video with English subtitles + audio
 - [x] `/verify` + TOML + operator Domain
-- [ ] Submit Make Waves form ([hackathons.xrpl-commons.org](https://hackathons.xrpl-commons.org/))
-- [ ] Capture 4 screenshots: Comparator mismatch, Generator, mint success, `/verify` valid
+- [ ] ~~Submit Make Waves form ([hackathons.xrpl-commons.org](https://hackathons.xrpl-commons.org/))~~ — not performed (Make Waves closed)
+- [ ] ~~Capture 4 screenshots: Comparator mismatch, Generator, mint success, `/verify` valid~~ — not performed (Make Waves closed)
 - [ ] Pin tweet + Discord one-pager linking demo + video
 
 ---
@@ -38,7 +42,7 @@ Copy-paste posts and banners: **[SOCIAL_KIT.md](SOCIAL_KIT.md)** · **[assets/ba
 
 | Channel | Why | Action |
 |---------|-----|--------|
-| **Make Waves form** | Official judging entry | Paste [SUBMISSION_DRAFT.md](SUBMISSION_DRAFT.md) + upload MP4 |
+| **Make Waves form** | Official judging entry — closed (not submitted; Make Waves closed 2026-09-21) | ~~Paste [SUBMISSION_DRAFT.md](SUBMISSION_DRAFT.md) + upload MP4~~ |
 | **XRPL Commons Discord / hackathon channels** | Judges + mentors hang out here | Post Discord blurb from SOCIAL_KIT |
 | **X (Twitter)** `@` XRPL / Commons / Xaman circles | Fast awareness | Pin launch tweet + header banner |
 | **10 seeded Mainnet mints** | Traction metric | Friends / operators with real wallets |
