@@ -1,5 +1,8 @@
 # Submission Draft: Make Waves on XRPL
 
+> **Estado / Status (dic-2026):** Make Waves on XRPL cerró el **21-sep-2026**. El proyecto **no fue enviado**: el registro final y el formulario de entrega no se completaron antes de la fecha límite del **21-jul-2026**. Este documento se conserva solo como documentación histórica.
+> **Status (Dec 2026):** Make Waves on XRPL closed on **2026-09-21**. The project was **not submitted**: the final registration and the submission form were not completed before the **2026-07-21** deadline. This document is kept as historical documentation only.
+
 Copy the sections below directly into the Devpost / Make Waves submission form.
 
 **Version:** 3.9.0 · **Demo video:** `assets/demo-make-waves.mp4`
@@ -16,7 +19,7 @@ Copy the sections below directly into the Devpost / Make Waves submission form.
 | **Live demo** | https://mosaico-criptografico.vercel.app |
 | **Verify** | https://mosaico-criptografico.vercel.app/verify |
 | **Repository** | https://github.com/CuevazaArt/mosaico-criptografico |
-| **NPM package** | https://www.npmjs.com/package/cryptographic_mosaic_keychain |
+| **NPM package** | Not published — `cryptographic_mosaic_keychain` is not on the npm registry (manifest prepared only) |
 | **Demo video** | `assets/demo-make-waves.mp4` (English subtitles + audio) |
 
 ---
@@ -63,7 +66,7 @@ Vanilla JS (Web Crypto + Web Audio), `xrpl.js`, non-custodial wallets (Xaman / G
 
 | Phase | Milestone |
 |-------|-----------|
-| **Now** | Live dApp + NPM + extension + verify + demo video |
+| **Now** | Live dApp + extension + verify + demo video (npm package not published) |
 | **30 days** | Adoption campaign — target 50+ self-mints; wallet outreach |
 | **60 days** | XLS proposal + PR sketches for Xaman/Gem/Crossmark |
 | **90 days** | Native wallet rendering → `account_nfts` before every outbound payment |
@@ -106,8 +109,8 @@ Identity NFTs + verification queries before payments. Conservative path: wallet 
 - [x] Public GitHub repository
 - [x] Live demo (Mainnet)
 - [x] Demo video (`assets/demo-make-waves.mp4`)
-- [ ] Screenshots (Comparator, mint success, `/verify`) — capture for form
-- [ ] Register on https://hackathons.xrpl-commons.org/
+- [ ] ~~Screenshots (Comparator, mint success, `/verify`)~~ — not performed (Make Waves closed)
+- [ ] ~~Register on https://hackathons.xrpl-commons.org/~~ — not performed (Make Waves closed)
 
 ---
 

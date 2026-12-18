@@ -6,10 +6,10 @@
 ![XRPL](https://img.shields.io/badge/XRPL-XLS--20%20NFT-23292F?logo=xrp&logoColor=white)
 ![Web Audio](https://img.shields.io/badge/Web%20Audio-API-orange)
 ![Vercel](https://img.shields.io/badge/deploy-Vercel-black?logo=vercel)
-![Status](https://img.shields.io/badge/status-hackathon%20prototype-orange)
+![Status](https://img.shields.io/badge/status-experimental%20prototype-orange)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-🇪🇸 **Resumen:** huella visual y sonora determinista para direcciones del XRP Ledger: si cambia un solo carácter de la dirección, el mosaico cambia por completo, lo que ayuda a detectar phishing y ataques de portapapeles. Prototipo de hackathon (Make Waves on XRPL), experimental.
+🇪🇸 **Resumen:** huella visual y sonora determinista para direcciones del XRP Ledger: si cambia un solo carácter de la dirección, el mosaico cambia por completo, lo que ayuda a detectar phishing y ataques de portapapeles. Prototipo experimental, desarrollado para Make Waves on XRPL (cerrado el 21-sep-2026; no enviado).
 
 | | |
 |---|---|
@@ -18,9 +18,9 @@
 | **Demo video** | [assets/demo-make-waves.mp4](assets/demo-make-waves.mp4) |
 | **Repository** | [github.com/CuevazaArt/mosaico-criptografico](https://github.com/CuevazaArt/mosaico-criptografico) |
 | **npm package** | Package manifest prepared (`cryptographic_mosaic_keychain`); not published to the npm registry yet |
-| **Hackathon** | Make Waves on XRPL — Security & Usability track |
+| **Hackathon** | Built for Make Waves on XRPL (Security & Usability track) — closed 2026-09-21; project not submitted |
 
-**Status:** experimental hackathon prototype. Not audited; on-chain actions are your own responsibility (see [LEGAL.md](LEGAL.md)).
+**Status:** experimental prototype. Not audited; on-chain actions are your own responsibility (see [LEGAL.md](LEGAL.md)).
 
 ---
 
@@ -38,9 +38,9 @@ Copy the wrong address? The mosaic **looks and sounds completely different**. No
 
 ---
 
-## Why this fits Make Waves
+## Why it was built for Make Waves
 
-Make Waves rewards projects that drive **real usage on the XRP Ledger**. Cryptographic Mosaic does exactly that:
+Make Waves, which closed on 2026-09-21, rewarded projects that drive **real usage on the XRP Ledger**. Cryptographic Mosaic was designed around exactly that:
 
 | XRPL capability | How we use it |
 |-----------------|---------------|
